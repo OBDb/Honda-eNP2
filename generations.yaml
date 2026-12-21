@@ -1,0 +1,9 @@
+references:
+  - "https://en.wikipedia.org/wiki/Honda_e:NP2"
+  - "https://global.honda/en/newsroom/news/2024/c240425aeng.html"
+
+generations:
+  - name: "First Generation"
+    start_year: 2024
+    end_year: null
+    description: "The e:NP2 is the second model of Honda's e:N series for China, a battery-electric crossover built and sold by GAC Honda in Guangzhou from April 2024. Its twin, the e:NS2, is built by Dongfeng Honda in Wuhan. Both use a 68.8 kWh CATL lithium-ion battery and a single front motor of about 150 kW, with a CLTC range of about 545 km."
